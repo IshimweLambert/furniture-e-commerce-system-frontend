@@ -4,8 +4,7 @@
 **Student ID:** 27546  
 **Project:** Furniture E-Commerce System
 
-React frontend for the Spring Boot and PostgreSQL backend. It follows the lecturer's R1-R14 examination requirements and uses Axios for all backend data.
-
+React frontend for the Spring Boot and PostgreSQL backend. 
 ## Requirements
 - Node.js and npm
 - PostgreSQL running with the Furniture E-Commerce System database
@@ -24,9 +23,8 @@ npm install
 npm run dev
 ```
 
-6. Open `http://localhost:5173` in your browser.
+6. Open `http://localhost:5173` 
 
-If the backend uses a different port, update the single `baseURL` in `src/api/api.js`.
 
 ## Implemented examination requirements
 - **R1-R2:** Axios configuration, one service file per entity, React Router menu, home page and 404 page.
@@ -51,9 +49,8 @@ Pages call service functions; they do not create Axios requests or contain hard-
 - Confirm the seed data is present and add at least two future-dated sales orders for the live demonstration.
 - Do not upload `node_modules`.
 - Create a **private** GitHub repository named `furniture-e-commerce-system-frontend`.
+Repository https://github.com/IshimweLambert/furniture-e-commerce-system-frontend.git
 - Invite `dushimimanapatrick@gmail.com` as a collaborator.
-- Add your actual backend repository URL here: `[PASTE YOUR BACKEND REPOSITORY URL]`.
-- Read `COMMIT-GUIDE.md` and make a separate commit after each requirement.
+backend repository URL here: https://github.com/IshimweLambert/furniture-e--commerce-system-backend`.
 
-## Important security note
-Do not commit database passwords or other credentials. Keep local secrets out of Git and use a placeholder or environment variable in any configuration shared with the lecturer.
+
